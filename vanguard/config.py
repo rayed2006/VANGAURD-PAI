@@ -83,5 +83,5 @@ AUTH_HOLD_S = 0.40             # gesture must be held this long before engaging
 RELEASE_GRACE_S = 0.15         # hand briefly lost -> wait this long before going safe (FIST = instant)
 
 # ---------------- Engagement sound (laptop speaker) ----------------
-SHOT_WAV = "sounds/beep.wav"      # loud 2 kHz beep, auto-generated on first run; replace with your own .wav to change it
+SHOT_WAV = "sounds/beep.wav"      # loud 2 kHz beep; replace with your own .wav to change it
 SHOT_REPEAT_S = 0.35              # fire again every 0.35 s while the trigger is held (0 = one shot only)
