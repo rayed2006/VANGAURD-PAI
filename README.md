@@ -6,6 +6,10 @@ and fires only while a human operator shows an **open palm** to the laptop camer
 The laptop does all the thinking (Python, YOLOv8-pose, MediaPipe); an Arduino Uno only drives the
 two servos and the trigger, and fails safe on its own if the laptop stops talking.
 
+**[Explore the interactive 3D wiring model »](https://rayed2006.github.io/VANGAURD-PAI/)**
+
+[![3D wiring model of the turret](docs/preview.jpg)](https://rayed2006.github.io/VANGAURD-PAI/)
+
 ## How it works
 
 ```
